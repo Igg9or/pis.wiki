@@ -10,5 +10,5 @@
 
 Диаграмма вариантов использования (UseCase) – это диаграмма, отражающая отношения между актерами и прецедентами и являющаяся составной частью модели прецедентов, позволяющей описать систему на концептуальном уровне.
 
-![image](https://imgur.com/a/cinns9n)
+![image](https://sun9-35.userapi.com/impg/znNa30mO8PgyxelxogBzO06fzqPpxugFPSpowA/L3y8E3lbM5c.jpg?size=985x609&quality=95&sign=eda389ef45ffe4dfc2ac335067c48a42&type=album)
 
