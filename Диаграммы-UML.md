@@ -57,3 +57,4 @@ A0
 ### 2.3. ER-диаграмма модулей
 ![image](https://sun9-86.userapi.com/impg/qh2Xp_HssYj-ZRRpQVMu7Dc37iyoxhVVJtszuA/gjhZkhP_Tq4.jpg?size=491x229&quality=95&sign=81bb4b1b1ca7996e3be21d0be9c84736&type=album)
 ## 3. Диаграмма последовательности (Sequence Diagram).
+![image](https://sun9-63.userapi.com/impg/xUpBAMoiVlenfUHZeqi0d_yWi5E73e_kR9aP4A/089QNNQNukk.jpg?size=528x353&quality=95&sign=c93706a08d99745b4f7333321fda5fdf&type=album)
