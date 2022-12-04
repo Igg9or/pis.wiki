@@ -53,7 +53,7 @@ A0
 ### 2.1 ER-диаграмма потоков
 ![image](https://sun9-53.userapi.com/impg/RkGj_XIiUBD1AUeK0P15cpfxHZ-2qYCDccDpwQ/yiLC1BBBZWI.jpg?size=590x235&quality=95&sign=cd92503b5fc36e68c2d829577e00581c&type=album)
 ### 2.2 ER-диаграмма ролей
-
+![image](https://sun9-80.userapi.com/impg/Rk7qPSnZhxYVDmBOISrjsoxNkQkQYWQr9uPMmQ/-12gXM9M_Ks.jpg?size=572x207&quality=95&sign=da0bf3e137a9ed25aa3f66012d82ffb6&type=album)
 ### 2.3. ER-диаграмма модулей
-
+https://sun9-86.userapi.com/impg/qh2Xp_HssYj-ZRRpQVMu7Dc37iyoxhVVJtszuA/gjhZkhP_Tq4.jpg?size=491x229&quality=95&sign=81bb4b1b1ca7996e3be21d0be9c84736&type=album
 ## 3. Диаграмма последовательности (Sequence Diagram).
