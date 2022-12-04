@@ -14,3 +14,12 @@
 
 ![image](https://sun9-35.userapi.com/impg/znNa30mO8PgyxelxogBzO06fzqPpxugFPSpowA/L3y8E3lbM5c.jpg?size=985x609&quality=95&sign=eda389ef45ffe4dfc2ac335067c48a42&type=album)
 
+### 1.Идентификатор прецедента
+A0
+### 2.Название прецедента
+Устранить проблему
+### 3.Контекст
+Решить ошибку, проявленную системой мониторинга
+### 3.Участники (actors) и цели (goals)
+
+
