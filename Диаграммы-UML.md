@@ -51,7 +51,7 @@ A0
 ## 2. Диаграммы классов (Class Diagram)
 Диаграммы классов к разрабатываемой системе представлены в пунктах 2.1-2.3.
 ### 2.1 ER-диаграмма потоков
-
+![image](https://sun9-53.userapi.com/impg/RkGj_XIiUBD1AUeK0P15cpfxHZ-2qYCDccDpwQ/yiLC1BBBZWI.jpg?size=590x235&quality=95&sign=cd92503b5fc36e68c2d829577e00581c&type=album)
 ### 2.2 ER-диаграмма ролей
 
 ### 2.3. ER-диаграмма модулей
